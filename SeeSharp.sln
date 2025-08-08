@@ -10,6 +10,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Product_Catalog_Manager", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Student_Management_App", "Student_Management_App\Student_Management_App.csproj", "{793E6CA7-52D6-4398-A8A5-B9498E0CF86D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Book Library App", "Book Library App\Book Library App.csproj", "{C38CA5CD-12A4-4317-9101-436C39CEFC7E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,5 +38,9 @@ Global
 		{793E6CA7-52D6-4398-A8A5-B9498E0CF86D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{793E6CA7-52D6-4398-A8A5-B9498E0CF86D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{793E6CA7-52D6-4398-A8A5-B9498E0CF86D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C38CA5CD-12A4-4317-9101-436C39CEFC7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C38CA5CD-12A4-4317-9101-436C39CEFC7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C38CA5CD-12A4-4317-9101-436C39CEFC7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C38CA5CD-12A4-4317-9101-436C39CEFC7E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
