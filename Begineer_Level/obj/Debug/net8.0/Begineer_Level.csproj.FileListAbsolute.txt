@@ -1,0 +1,14 @@
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\bin\Debug\net8.0\Begineer_Level.exe
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\bin\Debug\net8.0\Begineer_Level.deps.json
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\bin\Debug\net8.0\Begineer_Level.runtimeconfig.json
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\bin\Debug\net8.0\Begineer_Level.dll
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\bin\Debug\net8.0\Begineer_Level.pdb
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\Begineer_Level.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\Begineer_Level.AssemblyInfoInputs.cache
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\Begineer_Level.AssemblyInfo.cs
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\Begineer_Level.csproj.CoreCompileInputs.cache
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\Begineer_Level.dll
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\refint\Begineer_Level.dll
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\Begineer_Level.pdb
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\Begineer_Level.genruntimeconfig.cache
+C:\Users\97798\RiderProjects\SeeSharp\Begineer_Level\obj\Debug\net8.0\ref\Begineer_Level.dll
