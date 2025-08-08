@@ -1,0 +1,14 @@
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\bin\Debug\net8.0\Student_Management_App.exe
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\bin\Debug\net8.0\Student_Management_App.deps.json
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\bin\Debug\net8.0\Student_Management_App.runtimeconfig.json
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\bin\Debug\net8.0\Student_Management_App.dll
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\bin\Debug\net8.0\Student_Management_App.pdb
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\Student_Management_App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\Student_Management_App.AssemblyInfoInputs.cache
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\Student_Management_App.AssemblyInfo.cs
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\Student_Management_App.csproj.CoreCompileInputs.cache
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\Student_Management_App.dll
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\refint\Student_Management_App.dll
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\Student_Management_App.pdb
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\Student_Management_App.genruntimeconfig.cache
+C:\Users\97798\RiderProjects\SeeSharp\Student_Management_App\obj\Debug\net8.0\ref\Student_Management_App.dll
