@@ -1,0 +1,14 @@
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\bin\Debug\net8.0\Linq_Project.exe
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\bin\Debug\net8.0\Linq_Project.deps.json
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\bin\Debug\net8.0\Linq_Project.runtimeconfig.json
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\bin\Debug\net8.0\Linq_Project.dll
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\bin\Debug\net8.0\Linq_Project.pdb
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\Linq_Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\Linq_Project.AssemblyInfoInputs.cache
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\Linq_Project.AssemblyInfo.cs
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\Linq_Project.csproj.CoreCompileInputs.cache
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\Linq_Project.dll
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\refint\Linq_Project.dll
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\Linq_Project.pdb
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\Linq_Project.genruntimeconfig.cache
+C:\Users\97798\RiderProjects\SeeSharp\Linq_Project\obj\Debug\net8.0\ref\Linq_Project.dll
