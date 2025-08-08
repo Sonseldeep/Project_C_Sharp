@@ -1,0 +1,14 @@
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\bin\Debug\net8.0\Product_Catalog_Manager.exe
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\bin\Debug\net8.0\Product_Catalog_Manager.deps.json
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\bin\Debug\net8.0\Product_Catalog_Manager.runtimeconfig.json
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\bin\Debug\net8.0\Product_Catalog_Manager.dll
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\bin\Debug\net8.0\Product_Catalog_Manager.pdb
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\Product_Catalog_Manager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\Product_Catalog_Manager.AssemblyInfoInputs.cache
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\Product_Catalog_Manager.AssemblyInfo.cs
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\Product_Catalog_Manager.csproj.CoreCompileInputs.cache
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\Product_Catalog_Manager.dll
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\refint\Product_Catalog_Manager.dll
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\Product_Catalog_Manager.pdb
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\Product_Catalog_Manager.genruntimeconfig.cache
+C:\Users\97798\RiderProjects\SeeSharp\Product_Catalog_Manager\obj\Debug\net8.0\ref\Product_Catalog_Manager.dll
